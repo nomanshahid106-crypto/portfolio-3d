@@ -3,414 +3,406 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Muhammad Noman Shahid — SQA Associate | eBay & E-commerce Operations</title>
-<meta name="description" content="Professional portfolio of Muhammad Noman Shahid — BS Information Technology professional working in Software Quality Assurance (full-time, Mercury Sols) and eBay / e-commerce operations (part-time), with enterprise application support experience." />
+<title>Muhammad Noman Shahid — SQA Engineer & E-commerce Specialist</title>
+<meta name="description" content="Portfolio of Muhammad Noman Shahid — Software Quality Assurance engineer (full-time, Mercury Sols) and eBay / e-commerce operations specialist (part-time). Manual, API and performance testing; builder of 8 products." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="style.css" />
 </head>
-<body class="animated-mode">
-<div class="bg-static" aria-hidden="true"></div>
+<body>
+<div id="loader" aria-hidden="true"><div class="loader-mark">P</div><div class="loader-pct" id="loader-pct">0%</div></div>
+<div id="cursor" aria-hidden="true"></div>
 
-<header class="topbar">
-  <a class="logo" href="#hero" data-goto="0">Portfolio</a>
-  <div class="topbar-actions">
-    <button id="mode-toggle" class="mode-btn" type="button" aria-pressed="false">📄 View Full Profile Without Animations</button>
-  </div>
+<header class="top">
+  <a class="brand" href="#top"><span class="plus">+</span> Portfolio</a>
+  <span class="avail"><span class="dot" aria-hidden="true"></span> Available for SQA &amp; e-commerce work</span>
 </header>
 
-<nav class="dots" id="dots" aria-label="Section navigation"></nav>
-<div class="panel-count" id="panel-count" aria-hidden="true">01 / 11</div>
-
-<main class="stage" id="stage">
-
-  <!-- 01 HERO -->
-  <section class="panel" id="hero" data-title="Introduction" aria-label="Introduction">
-    <div class="panel-inner hero-grid">
+<main id="top">
+  <!-- HERO -->
+  <section class="hero wrap">
+    <div class="hero-main">
       <div class="hero-text">
-        <p class="eyebrow">BS Information Technology · Islamabad, Pakistan</p>
-        <h1>Muhammad<br/>Noman <span class="grad">Shahid</span></h1>
-        <p class="hero-roles">Software Quality Assurance (SQA) Associate</p>
-        <p class="hero-sub">Full-time SQA professional at Mercury Sols — testing websites, mobile apps, CRM, ERP and enterprise systems, and testing APIs with Postman. Alongside this, I manage eBay and e-commerce store operations part-time.</p>
+        <p class="hero-name">Muhammad Noman Shahid</p>
+        <p class="mono-line">SQA ENGINEER · E-COMMERCE SPECIALIST · RAHIM YAR KHAN, PAKISTAN · REMOTE</p>
+        <h1 class="hero-h1">I test<br/><em class="rotator" id="rotator">websites &amp; mobile apps.</em></h1>
+        <p class="hero-p">Software Quality Assurance engineer at Mercury Sols — manual, API and performance testing of websites, mobile apps, CRM, ERP and enterprise systems. Part-time, I run eBay and e-commerce store operations. On the side, I design and build products of my own.</p>
         <div class="hero-cta">
-          <button class="btn btn-primary" type="button" data-goto="3">View My Experience</button>
-          <button class="btn btn-ghost" type="button" data-goto="9">Hire Me</button>
+          <a class="btn-solid" href="#work">See selected work ↓</a>
+          <a class="btn-outline" href="#contact">✉ Start a conversation</a>
+          <a class="text-link" href="https://github.com/nomanshahid106-crypto" target="_blank" rel="noopener">GitHub ↗</a>
         </div>
-        <ul class="hero-contact">
-          <li>📍 Islamabad, Pakistan</li>
-          <li>✉️ <a href="mailto:noman.shahid437@gmail.com">noman.shahid437@gmail.com</a></li>
-          <li>📞 <a href="tel:+923055618922">0305-5618922</a></li>
-        </ul>
       </div>
-      <div class="hero-photo">
-        <div class="photo-ph" role="img" aria-label="Profile image placeholder">
-          <span class="photo-initials">MNS</span>
-          <span class="photo-label">Profile image placeholder</span>
-        </div>
-        <div class="hero-badges">
-          <span class="hbadge">💼 Full-time — SQA, Mercury Sols</span>
-          <span class="hbadge">🛒 Part-time — eBay &amp; E-commerce</span>
-          <span class="hbadge">🎓 BS Information Technology</span>
-        </div>
+      <div class="portrait" role="img" aria-label="Portrait placeholder with initials MNS">
+        <span class="portrait-initials">MNS</span>
+        <span class="portrait-label">MUHAMMAD NOMAN SHAHID</span>
       </div>
     </div>
+    <div class="stats-row">
+      <div class="stat"><strong data-count="8">0</strong><span>PRODUCTS BUILT</span></div>
+      <div class="stat"><strong data-count="5">0</strong><span>PROFESSIONAL ROLES</span></div>
+      <div class="stat"><strong data-count="6">0</strong><span>CORE SKILL AREAS</span></div>
+      <div class="stat"><strong data-count="3">0</strong><span>E-COMMERCE PLATFORMS</span></div>
+    </div>
+    <p class="recent-line">CURRENTLY · MERCURY SOLS (FULL-TIME SQA) · INDEPENDENT E-COMMERCE CLIENTS (PART-TIME)</p>
   </section>
 
-  <!-- 02 SUMMARY -->
-  <section class="panel" id="summary" data-title="Professional Summary" aria-label="Professional Summary">
-    <div class="panel-inner">
-      <h2 class="p-title"><span>02</span> Professional Summary</h2>
-      <div class="card summary-card">
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Software Quality Assurance <i>+</i> Manual &amp; Functional Testing <i>+</i> API Testing · Postman <i>+</i> Performance · JMeter <i>+</i> eBay Store Management <i>+</i> Product Building <i>+</i> Available for freelance <i>+</i>&nbsp;</span>
+      <span>Software Quality Assurance <i>+</i> Manual &amp; Functional Testing <i>+</i> API Testing · Postman <i>+</i> Performance · JMeter <i>+</i> eBay Store Management <i>+</i> Product Building <i>+</i> Available for freelance <i>+</i>&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- 01 INTRODUCTION -->
+  <section class="section wrap reveal" id="about">
+    <p class="sec-label">01 / INTRODUCTION</p>
+    <h2 class="sec-h">Quality first.<br/><span>Tested, checked, shipped.</span></h2>
+    <div class="intro-grid">
+      <div class="intro-text">
         <p>BS Information Technology professional with combined experience in software quality assurance, enterprise application support, and e-commerce store management.</p>
         <p>Experienced in manual testing of websites, mobile applications, CRM, ERP, and enterprise systems; API testing with Postman; performance testing with Apache JMeter; and web/mobile test automation tools including Selenium, Playwright, and Appium.</p>
         <p>Also brings hands-on eBay store operations experience covering product research, listing management, sourcing, inventory, order processing, and customer support. Detail-oriented, analytical, and comfortable working with technical and business teams.</p>
       </div>
-      <div class="fact-grid">
-        <div class="card fact"><strong>Full-time role</strong><span>SQA Associate — Mercury Sols</span></div>
-        <div class="card fact"><strong>Part-time work</strong><span>eBay Store Management &amp; E-commerce Operations (remote)</span></div>
-        <div class="card fact"><strong>Support background</strong><span>Facilitation Officer, User Support — Pakistan Revenue Automation Ltd. (2020–2024)</span></div>
-        <div class="card fact"><strong>Education</strong><span>BS Information Technology — GC University Faisalabad</span></div>
-      </div>
+      <dl class="facts">
+        <div><dt>FULL-TIME ROLE</dt><dd>SQA Associate — Mercury Sols</dd></div>
+        <div><dt>PART-TIME WORK</dt><dd>eBay &amp; E-commerce Operations (remote)</dd></div>
+        <div><dt>BEFORE THAT</dt><dd>Facilitation Officer, User Support — PRAL (2020–2024)</dd></div>
+        <div><dt>EDUCATION</dt><dd>BS Information Technology — GC University Faisalabad</dd></div>
+      </dl>
     </div>
   </section>
 
-  <!-- 03 SKILLS -->
-  <section class="panel" id="skills" data-title="Technical Skills" aria-label="Technical Skills">
-    <div class="panel-inner">
-      <h2 class="p-title"><span>03</span> Technical Skills</h2>
-      <div class="skills-grid">
-        <div class="card skill"><div class="s-icon">🧪</div><h3>Software QA &amp; Testing</h3><p>Manual, Functional, Regression, UI, Exploratory, Cross-browser &amp; Mobile Testing</p></div>
-        <div class="card skill"><div class="s-icon">🔌</div><h3>API &amp; Performance Testing</h3><p>Postman, Apache JMeter, Request/Response Validation</p></div>
-        <div class="card skill"><div class="s-icon">🤖</div><h3>Automation Testing</h3><p>Selenium, Playwright, Appium</p></div>
-        <div class="card skill"><div class="s-icon">🛒</div><h3>E-commerce</h3><p>eBay Store Management, Product Research, Listings, Sourcing, Inventory &amp; Orders</p></div>
-        <div class="card skill"><div class="s-icon">🏢</div><h3>Business Systems</h3><p>CRM, ERP, Enterprise Applications, Workflow Validation, User Support</p></div>
-        <div class="card skill"><div class="s-icon">🧰</div><h3>Tools &amp; Productivity</h3><p>MS Excel, MS Word, Jira (working familiarity), Windows</p></div>
-      </div>
+  <!-- 02 TOOLKIT -->
+  <section class="section wrap reveal" id="toolkit">
+    <p class="sec-label">02 / TOOLKIT</p>
+    <h2 class="sec-h">The tools of the trade,<br/><span>and the tests I run with them.</span></h2>
+    <ol class="toolkit">
+      <li><span>01</span>Manual Testing</li>
+      <li><span>02</span>Functional Testing</li>
+      <li><span>03</span>Regression Testing</li>
+      <li><span>04</span>UI / UX Testing</li>
+      <li><span>05</span>Exploratory Testing</li>
+      <li><span>06</span>Cross-Browser Testing</li>
+      <li><span>07</span>Mobile App Testing</li>
+      <li><span>08</span>API Testing — Postman</li>
+      <li><span>09</span>Performance Testing — JMeter</li>
+      <li><span>010</span>Selenium</li>
+      <li><span>011</span>Playwright</li>
+      <li><span>012</span>Appium</li>
+      <li><span>013</span>Jira</li>
+      <li><span>014</span>eBay Store Management</li>
+      <li><span>015</span>Shopify Operations</li>
+      <li><span>016</span>MS Excel &amp; Documentation</li>
+    </ol>
+    <div class="stats-band">
+      <div class="stat"><strong>8</strong><span>PRODUCTS BUILT</span></div>
+      <div class="stat"><strong>5</strong><span>PROFESSIONAL ROLES</span></div>
+      <div class="stat"><strong>6</strong><span>CORE SKILL AREAS</span></div>
+      <div class="stat"><strong>3</strong><span>E-COMMERCE PLATFORMS</span></div>
     </div>
   </section>
 
-  <!-- 04 EXPERIENCE -->
-  <section class="panel" id="experience" data-title="Professional Experience" aria-label="Professional Experience">
-    <div class="panel-inner">
-      <h2 class="p-title"><span>04</span> Professional Experience</h2>
-      <div class="xp-list">
-        <article class="card xp">
-          <header><h3>Software Quality Assurance (SQA) Associate</h3><span class="xp-badge full">Full-time</span></header>
-          <p class="xp-meta">Mercury Sols · Sep 2026 – Present · Rahim Yar Khan, Pakistan</p>
-          <ul>
-            <li>Perform manual testing of websites and mobile applications to verify functionality, usability, and overall application quality.</li>
-            <li>Test CRM systems, ERP solutions, and enterprise applications against functional requirements and expected workflows.</li>
-            <li>Execute functional, regression, UI, and exploratory testing to identify defects and inconsistencies.</li>
-            <li>Perform API testing using Postman, validating endpoints, response codes, response data, and request/response behavior.</li>
-            <li>Identify, document, and report software defects with clear descriptions and supporting evidence; retest fixes and communicate results.</li>
-            <li>Test application workflows, business logic, forms, data handling, and user interactions across devices, browsers, and screen sizes.</li>
-            <li>Use Apache JMeter for performance/load testing activities and contribute to software quality improvement with developers and team members.</li>
-          </ul>
-        </article>
-        <article class="card xp">
-          <header><h3>eBay Store Management &amp; E-commerce Operations</h3><span class="xp-badge part">Part-time</span></header>
-          <p class="xp-meta">Independent / Client Store Operations · Remote</p>
-          <ul>
-            <li>Manage day-to-day eBay store activities, including product research, product sourcing, listing creation, and listing optimization.</li>
-            <li>Prepare product titles, item specifics, descriptions, and relevant keywords to improve listing quality and discoverability.</li>
-            <li>Coordinate product sourcing from suppliers and manage inventory records, stock availability, and quantity updates.</li>
-            <li>Monitor orders, coordinate shipping and fulfillment, and follow up on delivery or order-related issues.</li>
-            <li>Respond to customer inquiries and support routine after-sales activities, including returns, refunds, and order concerns.</li>
-            <li>Review store performance and sales information, maintain operational records, and support smooth store workflows.</li>
-          </ul>
-        </article>
-        <article class="card xp">
-          <header><h3>Facilitation Officer – User Support Department</h3><span class="xp-badge full">Full-time</span></header>
-          <p class="xp-meta">Pakistan Revenue Automation Ltd. – Sadiqabad · Sep 2020 – May 2024</p>
-          <ul>
-            <li>Provided technical training and support for enterprise systems used by Customs staff, including WeBoc, Anti-Smuggling Portal, and Sales Trac.</li>
-            <li>Investigated and resolved software, hardware, networking, and application-related issues.</li>
-            <li>Performed software installations and operating-system configuration to maintain workstation readiness.</li>
-            <li>Prepared technical and operational reports and maintained accurate documentation.</li>
-            <li>Supported GD filing and documentation processes and provided technical guidance to clearing agents.</li>
-            <li>Worked with users and stakeholders to identify issues, communicate requirements, and restore smooth operations.</li>
-          </ul>
-        </article>
-        <article class="card xp">
-          <header><h3>YouTube Content Manager</h3></header>
-          <p class="xp-meta">Whizzy Marketing – Rawalpindi · Oct 2019 – Mar 2020</p>
-          <ul>
-            <li>Managed day-to-day content operations and scheduling for multiple YouTube channels.</li>
-            <li>Coordinated uploads, workflow requirements, and routine channel-management tasks.</li>
-          </ul>
-        </article>
-        <article class="card xp">
-          <header><h3>Digital Marketing Associate</h3></header>
-          <p class="xp-meta">Zaman IT Networks – Faisalabad · Sep 2017 – Jul 2019</p>
-          <ul>
-            <li>Managed client digital accounts, content, queries, and routine online operations.</li>
-            <li>Supported paid advertising campaigns and maintained communication with clients.</li>
-          </ul>
-        </article>
-      </div>
+  <!-- 03 EXPERIENCE -->
+  <section class="section wrap reveal" id="experience">
+    <p class="sec-label">03 / EXPERIENCE</p>
+    <h2 class="sec-h">Where I've worked,<br/><span>and what I did there.</span></h2>
+    <div class="xp-rows">
+      <article class="xp-row">
+        <div class="xp-head"><h3>Software Quality Assurance (SQA) Associate</h3><p class="mono-line">MERCURY SOLS · FULL-TIME · SEP 2026 – PRESENT · RAHIM YAR KHAN</p></div>
+        <ul>
+          <li>Perform manual testing of websites and mobile applications to verify functionality, usability, and overall application quality.</li>
+          <li>Test CRM systems, ERP solutions, and enterprise applications against functional requirements and expected workflows.</li>
+          <li>Execute functional, regression, UI, and exploratory testing to identify defects and inconsistencies.</li>
+          <li>Perform API testing using Postman, validating endpoints, response codes, response data, and request/response behavior.</li>
+          <li>Identify, document, and report software defects with clear descriptions and supporting evidence; retest fixes and communicate results.</li>
+          <li>Test application workflows, business logic, forms, data handling, and user interactions across devices, browsers, and screen sizes.</li>
+          <li>Use Apache JMeter for performance/load testing activities and contribute to software quality improvement with developers and team members.</li>
+        </ul>
+      </article>
+      <article class="xp-row">
+        <div class="xp-head"><h3>eBay Store Management &amp; E-commerce Operations</h3><p class="mono-line">INDEPENDENT / CLIENT STORES · PART-TIME · REMOTE</p></div>
+        <ul>
+          <li>Manage day-to-day eBay store activities — product research, sourcing, listing creation, and listing optimization.</li>
+          <li>Prepare product titles, item specifics, descriptions, and keywords to improve listing quality and discoverability.</li>
+          <li>Coordinate sourcing from suppliers; manage inventory records, stock availability, and quantity updates.</li>
+          <li>Monitor orders, coordinate shipping and fulfillment, and follow up on delivery or order-related issues.</li>
+          <li>Respond to customer inquiries and support after-sales activities — returns, refunds, and order concerns.</li>
+          <li>Review store performance and sales information; maintain operational records and smooth store workflows.</li>
+        </ul>
+      </article>
+      <article class="xp-row">
+        <div class="xp-head"><h3>Facilitation Officer — User Support Department</h3><p class="mono-line">PAKISTAN REVENUE AUTOMATION LTD. · SADIQABAD · SEP 2020 – MAY 2024</p></div>
+        <ul>
+          <li>Provided technical training and support for enterprise systems used by Customs staff, including WeBoc, Anti-Smuggling Portal, and Sales Trac.</li>
+          <li>Investigated and resolved software, hardware, networking, and application-related issues.</li>
+          <li>Performed software installations and operating-system configuration to maintain workstation readiness.</li>
+          <li>Prepared technical and operational reports and maintained accurate documentation.</li>
+          <li>Supported GD filing and documentation processes and provided technical guidance to clearing agents.</li>
+          <li>Worked with users and stakeholders to identify issues, communicate requirements, and restore smooth operations.</li>
+        </ul>
+      </article>
+      <article class="xp-row">
+        <div class="xp-head"><h3>YouTube Content Manager</h3><p class="mono-line">WHIZZY MARKETING · RAWALPINDI · OCT 2019 – MAR 2020</p></div>
+        <ul>
+          <li>Managed day-to-day content operations and scheduling for multiple YouTube channels.</li>
+          <li>Coordinated uploads, workflow requirements, and routine channel-management tasks.</li>
+        </ul>
+      </article>
+      <article class="xp-row">
+        <div class="xp-head"><h3>Digital Marketing Associate</h3><p class="mono-line">ZAMAN IT NETWORKS · FAISALABAD · SEP 2017 – JUL 2019</p></div>
+        <ul>
+          <li>Managed client digital accounts, content, queries, and routine online operations.</li>
+          <li>Supported paid advertising campaigns and maintained communication with clients.</li>
+        </ul>
+      </article>
     </div>
   </section>
 
-  <!-- 05 SQA -->
-  <section class="panel" id="sqa" data-title="Software Quality Assurance" aria-label="Software Quality Assurance">
-    <div class="panel-inner">
-      <h2 class="p-title"><span>05</span> Software Quality Assurance (SQA)</h2>
-      <p class="p-lead">Manual testing of websites, mobile applications, CRM, ERP, and enterprise systems — against functional requirements and expected workflows.</p>
-      <div class="two-col">
-        <div class="card">
-          <h3>Testing I perform</h3>
-          <ul class="tick">
-            <li>Manual, functional, regression, UI, and exploratory testing</li>
-            <li>Cross-browser and mobile testing across devices and screen sizes</li>
-            <li>API testing with Postman — endpoints, response codes, and response data</li>
-            <li>Performance / load testing activities with Apache JMeter</li>
-            <li>Web/mobile test automation tools: Selenium, Playwright, Appium</li>
-            <li>Workflows, business logic, forms, data handling, and user interactions</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>How I work</h3>
-          <ul class="tick">
-            <li>Identify defects and inconsistencies through structured test execution</li>
-            <li>Document and report defects with clear descriptions and supporting evidence</li>
-            <li>Retest fixes and communicate results to developers and team members</li>
-            <li>Contribute to overall software quality improvement</li>
-          </ul>
-          <h3 class="mt">Services</h3>
-          <div class="chips">
-            <span>Manual Testing</span><span>Website Testing</span><span>Mobile Application Testing</span><span>API Testing</span><span>Performance Testing</span><span>Automation Testing</span>
-          </div>
-        </div>
-      </div>
+  <!-- 04 SELECTED WORK -->
+  <section class="section wrap reveal" id="work">
+    <p class="sec-label">04 / SELECTED WORK</p>
+    <h2 class="sec-h">Things I've tested, run<br/><span>and built — and stand behind.</span></h2>
+    <div class="filters" role="group" aria-label="Filter work by category">
+      <button class="chip active" type="button" data-filter="all">All work 17</button>
+      <button class="chip" type="button" data-filter="apps">Built apps 8</button>
+      <button class="chip" type="button" data-filter="sqa">SQA &amp; testing 4</button>
+      <button class="chip" type="button" data-filter="ecom">E-commerce 2</button>
+      <button class="chip" type="button" data-filter="support digital">Support &amp; digital 3</button>
+    </div>
+    <div class="work-grid">
+      <article class="work-card" data-cat="sqa webapp">
+        <div class="wc-visual v1" aria-hidden="true">🏢</div>
+        <p class="wc-meta"><span>SQA · WEB APPLICATION</span><span>MERCURY SOLS</span></p>
+        <h3>CRM, ERP &amp; Enterprise Application Testing</h3>
+        <p class="wc-desc">Tested CRM systems, ERP solutions, and enterprise applications against functional requirements and expected workflows.</p>
+        <div class="tags"><span>Manual Testing</span><span>Functional Testing</span><span>Workflow Validation</span></div>
+        <p class="wc-foot">MY CONTRIBUTION — TESTING &amp; QUALITY ASSURANCE</p>
+      </article>
+      <article class="work-card" data-cat="sqa webapp mobile">
+        <div class="wc-visual v2" aria-hidden="true">📱</div>
+        <p class="wc-meta"><span>SQA · WEB + MOBILE</span><span>MERCURY SOLS</span></p>
+        <h3>Website &amp; Mobile Application Testing</h3>
+        <p class="wc-desc">Manual testing of websites and mobile applications — functionality, usability, and overall quality across devices, browsers, and screen sizes.</p>
+        <div class="tags"><span>Functional</span><span>Regression</span><span>UI</span><span>Exploratory</span></div>
+        <p class="wc-foot">MY CONTRIBUTION — TESTING &amp; DEFECT REPORTING</p>
+      </article>
+      <article class="work-card" data-cat="sqa webapp">
+        <div class="wc-visual v3" aria-hidden="true">🔌</div>
+        <p class="wc-meta"><span>SQA · API</span><span>MERCURY SOLS</span></p>
+        <h3>API Testing &amp; Validation</h3>
+        <p class="wc-desc">API testing using Postman — validating endpoints, response codes, response data, and request/response behavior.</p>
+        <div class="tags"><span>Postman</span><span>API Testing</span><span>Validation</span></div>
+        <p class="wc-foot">MY CONTRIBUTION — API TESTING &amp; VALIDATION</p>
+      </article>
+      <article class="work-card" data-cat="sqa">
+        <div class="wc-visual v4" aria-hidden="true">⚡</div>
+        <p class="wc-meta"><span>SQA · PERFORMANCE</span><span>MERCURY SOLS</span></p>
+        <h3>Performance &amp; Load Testing</h3>
+        <p class="wc-desc">Performance and load testing activities using Apache JMeter, contributing to software quality improvement with developers and team members.</p>
+        <div class="tags"><span>Apache JMeter</span><span>Performance Testing</span></div>
+        <p class="wc-foot">MY CONTRIBUTION — PERFORMANCE TESTING SUPPORT</p>
+      </article>
+      <article class="work-card" data-cat="ecom">
+        <div class="wc-visual v6" aria-hidden="true">🛒</div>
+        <p class="wc-meta"><span>E-COMMERCE · EBAY</span><span>PART-TIME · REMOTE</span></p>
+        <h3>eBay Store Operations</h3>
+        <p class="wc-desc">Day-to-day management of eBay stores — product research, sourcing, listing creation and optimization, inventory, order processing, and customer support.</p>
+        <div class="tags"><span>eBay</span><span>Product Research</span><span>Listings</span><span>Inventory &amp; Orders</span></div>
+        <p class="wc-foot">MY CONTRIBUTION — STORE MANAGEMENT &amp; OPERATIONS</p>
+      </article>
+      <article class="work-card" data-cat="ecom">
+        <div class="wc-visual v7" aria-hidden="true">🏬</div>
+        <p class="wc-meta"><span>E-COMMERCE · MULTI-PLATFORM</span><span>OPERATIONS</span></p>
+        <h3>Shopify, Amazon &amp; Walmart Operations</h3>
+        <p class="wc-desc">Shopify store creation, product listing, sales management, and order activities; Amazon/Walmart product research, listing, order fulfillment, and store operations.</p>
+        <div class="tags"><span>Shopify</span><span>Amazon</span><span>Walmart</span></div>
+        <p class="wc-foot">MY CONTRIBUTION — E-COMMERCE OPERATIONS</p>
+      </article>
+      <article class="work-card" data-cat="support webapp">
+        <div class="wc-visual v8" aria-hidden="true">🛠️</div>
+        <p class="wc-meta"><span>SUPPORT · ENTERPRISE SYSTEMS</span><span>PRAL · 2020–2024</span></p>
+        <h3>Enterprise Systems Support &amp; Training</h3>
+        <p class="wc-desc">Technical training and support for enterprise systems used by Customs staff — WeBoc, Anti-Smuggling Portal, and Sales Trac — plus resolving software, hardware, and networking issues.</p>
+        <div class="tags"><span>User Support</span><span>Technical Training</span><span>Enterprise Systems</span></div>
+        <p class="wc-foot">MY CONTRIBUTION — SUPPORT &amp; TRAINING (NOT DEVELOPMENT)</p>
+      </article>
+      <article class="work-card" data-cat="digital">
+        <div class="wc-visual v9" aria-hidden="true">🎬</div>
+        <p class="wc-meta"><span>DIGITAL · YOUTUBE</span><span>WHIZZY MARKETING</span></p>
+        <h3>YouTube Channel Content Operations</h3>
+        <p class="wc-desc">Managed day-to-day content operations and scheduling for multiple YouTube channels — uploads, workflow requirements, and routine channel management.</p>
+        <div class="tags"><span>YouTube</span><span>Content Operations</span><span>Scheduling</span></div>
+        <p class="wc-foot">MY CONTRIBUTION — CONTENT MANAGEMENT</p>
+      </article>
+      <article class="work-card" data-cat="digital">
+        <div class="wc-visual v10" aria-hidden="true">📣</div>
+        <p class="wc-meta"><span>DIGITAL · MARKETING</span><span>ZAMAN IT NETWORKS</span></p>
+        <h3>Digital Marketing Accounts &amp; Campaigns</h3>
+        <p class="wc-desc">Managed client digital accounts, content, and queries; supported paid advertising campaigns and maintained client communication.</p>
+        <div class="tags"><span>Digital Marketing</span><span>Paid Campaigns</span><span>Client Accounts</span></div>
+        <p class="wc-foot">MY CONTRIBUTION — ACCOUNT MANAGEMENT &amp; CAMPAIGN SUPPORT</p>
+      </article>
+
+      <article class="work-card" data-cat="apps mobile webapp">
+        <div class="wc-visual v11" aria-hidden="true">🧾</div>
+        <p class="wc-meta"><span>BUILT PRODUCT · POS</span><span>MOBILE + WEB</span></p>
+        <h3>Counterly — POS for Small Shops</h3>
+        <p class="wc-desc">A complete point-of-sale product: mobile app with checkout, refunds, stock and barcode scanning, plus a web portal and an admin dashboard with per-user web access control.</p>
+        <div class="tags"><span>React Native</span><span>Next.js</span><span>Supabase</span></div>
+        <p class="wc-foot">MY CONTRIBUTION — DESIGNED &amp; BUILT</p>
+      </article>
+      <article class="work-card" data-cat="apps webapp">
+        <div class="wc-visual v12" aria-hidden="true">📊</div>
+        <p class="wc-meta"><span>BUILT PRODUCT · MARKETS</span><span>WEB APP</span></p>
+        <h3>MarketPulse — Market Probability Platform</h3>
+        <p class="wc-desc">A web platform for crypto and forex traders covering 48 pairs, with probability analysis from free data sources only, classified market news, pair charts, and a daily blog.</p>
+        <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Market Data</span></div>
+        <p class="wc-foot">MY CONTRIBUTION — DESIGNED &amp; BUILT</p>
+      </article>
+      <article class="work-card" data-cat="apps webapp">
+        <div class="wc-visual v13" aria-hidden="true">🏠</div>
+        <p class="wc-meta"><span>BUILT PRODUCT · REAL ESTATE</span><span>WEB APP</span></p>
+        <h3>PropMatch — Real Estate Matching</h3>
+        <p class="wc-desc">An admin-mediated property platform for Rahim Yar Khan: owners list properties, seekers submit requirements, and the admin gets scored match suggestions and a deals pipeline. English / Roman Urdu.</p>
+        <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Bilingual UI</span></div>
+        <p class="wc-foot">MY CONTRIBUTION — DESIGNED &amp; BUILT</p>
+      </article>
+      <article class="work-card" data-cat="apps webapp">
+        <div class="wc-visual v14" aria-hidden="true">💌</div>
+        <p class="wc-meta"><span>BUILT PRODUCT · SOCIAL</span><span>WEB APP</span></p>
+        <h3>LoveLink — AI Love Proposal Platform</h3>
+        <p class="wc-desc">A no-signup platform where a sender builds a personalised proposal page (styles, themes, music, languages) and tracks the recipient's response through a private tracking link.</p>
+        <div class="tags"><span>Next.js</span><span>TypeScript</span></div>
+        <p class="wc-foot">MY CONTRIBUTION — DESIGNED &amp; BUILT</p>
+      </article>
+      <article class="work-card" data-cat="apps webapp">
+        <div class="wc-visual v15" aria-hidden="true">📞</div>
+        <p class="wc-meta"><span>BUILT PRODUCT · AI CALLING</span><span>SAAS · DEMO MODE</span></p>
+        <h3>CallAgent — AI Outbound Call Platform</h3>
+        <p class="wc-desc">A SaaS platform where customers run AI outbound call campaigns — two agents (Truck Dispatcher and E-commerce Brand Approval), subscription packages with minute wallets, and a dedicated number per customer.</p>
+        <div class="tags"><span>Next.js</span><span>AI Voice</span><span>SaaS</span></div>
+        <p class="wc-foot">MY CONTRIBUTION — DESIGNED &amp; BUILT (DEMO MODE)</p>
+      </article>
+      <article class="work-card" data-cat="apps mobile">
+        <div class="wc-visual v16" aria-hidden="true">📸</div>
+        <p class="wc-meta"><span>BUILT PRODUCT · AI CAMERA</span><span>MOBILE APP</span></p>
+        <h3>PromptCam — AI Camera App</h3>
+        <p class="wc-desc">A mobile app where you capture your own photo and edit it by typing a prompt, using AI image editing — pick a style, describe the change, get a new photo.</p>
+        <div class="tags"><span>React Native</span><span>Expo</span><span>AI Image Edit</span></div>
+        <p class="wc-foot">MY CONTRIBUTION — DESIGNED &amp; BUILT</p>
+      </article>
+      <article class="work-card" data-cat="apps mobile">
+        <div class="wc-visual v17" aria-hidden="true">🗂️</div>
+        <p class="wc-meta"><span>BUILT PRODUCT · DOCUMENTS</span><span>MOBILE APP</span></p>
+        <h3>DocVault — Document Storage App</h3>
+        <p class="wc-desc">A personal document storage app with private cloud storage, organised categories, biometric lock, and offline-first behaviour — documents save on the phone first and sync when internet returns.</p>
+        <div class="tags"><span>React Native</span><span>Expo</span><span>Supabase</span></div>
+        <p class="wc-foot">MY CONTRIBUTION — DESIGNED &amp; BUILT</p>
+      </article>
+      <article class="work-card" data-cat="apps webapp">
+        <div class="wc-visual v18" aria-hidden="true">🏢</div>
+        <p class="wc-meta"><span>BUILT PRODUCT · 3D</span><span>WEB EXPERIENCE</span></p>
+        <h3>Office 3D Walk</h3>
+        <p class="wc-desc">A walkable 3D office in the browser: desks, meeting room and sofa area, with an animated character you walk using keyboard or a mobile joystick, in first or third person.</p>
+        <div class="tags"><span>Three.js</span><span>WebGL</span></div>
+        <p class="wc-foot">MY CONTRIBUTION — DESIGNED &amp; BUILT</p>
+      </article>
     </div>
   </section>
 
-  <!-- 06 EBAY & E-COMMERCE -->
-  <section class="panel" id="ecommerce" data-title="eBay & E-commerce Management" aria-label="eBay and E-commerce Management">
-    <div class="panel-inner">
-      <h2 class="p-title"><span>06</span> eBay &amp; E-commerce Management <span class="xp-badge part">Part-time</span></h2>
-      <p class="p-lead">Part-time, remote — independent and client store operations, run alongside my full-time SQA role.</p>
-      <div class="two-col">
-        <div class="card">
-          <h3>eBay store operations</h3>
-          <ul class="tick">
-            <li>Product research and product sourcing from suppliers</li>
-            <li>Listing creation and optimization — titles, item specifics, descriptions, keywords</li>
-            <li>Inventory management — stock records, availability, and quantity updates</li>
-            <li>Order processing — shipping and fulfillment coordination, delivery follow-up</li>
-            <li>Customer support — inquiries, returns, refunds, and after-sales concerns</li>
-            <li>Store performance and sales reviews; operational record keeping</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>Additional e-commerce &amp; digital experience</h3>
-          <ul class="tick">
-            <li><strong>Shopify:</strong> Store creation, product listing, sales management, and order-related activities.</li>
-            <li><strong>Amazon / Walmart:</strong> Product research and listing, order fulfillment, and store operations.</li>
-            <li><strong>Digital Marketing:</strong> Social media account management, content coordination, and paid campaign support.</li>
-            <li><strong>WordPress:</strong> Basic website development and content management.</li>
-          </ul>
-          <h3 class="mt">Services</h3>
-          <div class="chips">
-            <span>eBay Store Management</span><span>Product Research</span><span>Product Listing Optimization</span><span>Inventory Management</span><span>Order Processing</span><span>E-commerce Operations</span>
-          </div>
-        </div>
-      </div>
+  <!-- 05 PRINCIPLES -->
+  <section class="section wrap reveal" id="principles">
+    <p class="sec-label">05 / PRINCIPLES</p>
+    <h2 class="sec-h">How I work,<br/><span>on most days.</span></h2>
+    <div class="principle-feature">
+      <span class="p-num">01</span>
+      <div><h3>Attention to detail</h3><p>Defects hide in the details — a wrong label, a skipped field, a response code nobody checked. I read software closely, field by field and flow by flow.</p></div>
+    </div>
+    <div class="principles-grid">
+      <div class="principle"><span class="p-num">02</span><h3>Analytical thinking</h3><p>Every bug has a cause. I trace behaviour back to the requirement, the workflow and the expected result until it makes sense.</p></div>
+      <div class="principle"><span class="p-num">03</span><h3>Problem solving</h3><p>I don't just report problems — I isolate them, reproduce them, and hand over evidence a developer can act on immediately.</p></div>
+      <div class="principle"><span class="p-num">04</span><h3>Documentation</h3><p>Clear bug reports with steps, expected vs actual results, and supporting evidence — nothing gets lost between tester, developer and client.</p></div>
+      <div class="principle"><span class="p-num">05</span><h3>Communication</h3><p>Results communicated plainly and on time, to technical and business teams alike.</p></div>
+      <div class="principle"><span class="p-num">06</span><h3>Teamwork</h3><p>Quality is a team outcome — I work with developers and stakeholders to ship, not to blame.</p></div>
+      <div class="principle"><span class="p-num">07</span><h3>Adaptability</h3><p>Websites, mobile apps, CRM, ERP, enterprise systems — new domains are a testing brief, not a barrier.</p></div>
+      <div class="principle"><span class="p-num">08</span><h3>Independent working</h3><p>Part-time store operations and my own products run on self-discipline — planned, tracked and delivered without supervision.</p></div>
     </div>
   </section>
 
-  <!-- 07 SHOWCASE -->
-  <section class="panel" id="showcase" data-title="Projects & Work Showcase" aria-label="Projects and Work Showcase">
-    <div class="panel-inner">
-      <h2 class="p-title"><span>07</span> Projects &amp; Work Showcase</h2>
-      <p class="p-lead">A showcase of the work described in my CV, plus the products I designed and built as an independent product builder. My contribution is stated exactly as it was — testing, data validation, support, operations, or building.</p>
-      <div class="filters" role="group" aria-label="Filter showcase by category">
-        <button class="chip active" type="button" data-filter="all">All</button>
-        <button class="chip" type="button" data-filter="sqa">SQA</button>
-        <button class="chip" type="button" data-filter="webapp">Web Applications</button>
-        <button class="chip" type="button" data-filter="mobile">Mobile Applications</button>
-        <button class="chip" type="button" data-filter="ecom">E-commerce</button>
-        <button class="chip" type="button" data-filter="support">IT Support</button>
-        <button class="chip" type="button" data-filter="digital">Digital</button>
-        <button class="chip" type="button" data-filter="apps">Built Apps &amp; Products</button>
-      </div>
-      <div class="show-grid">
-        <article class="card show" data-cat="sqa webapp">
-          <div class="show-visual v1" aria-hidden="true">🏢</div>
-          <h3>CRM, ERP &amp; Enterprise Application Testing</h3>
-          <p>Tested CRM systems, ERP solutions, and enterprise applications against functional requirements and expected workflows at Mercury Sols.</p>
-          <div class="tags"><span>Manual Testing</span><span>Functional Testing</span><span>Workflow Validation</span></div>
-          <p class="contrib"><strong>My contribution:</strong> Testing &amp; quality assurance</p>
-        </article>
-        <article class="card show" data-cat="sqa webapp mobile">
-          <div class="show-visual v2" aria-hidden="true">📱</div>
-          <h3>Website &amp; Mobile Application Testing</h3>
-          <p>Manual testing of websites and mobile applications — functionality, usability, and overall quality across devices, browsers, and screen sizes.</p>
-          <div class="tags"><span>Functional</span><span>Regression</span><span>UI</span><span>Exploratory</span><span>Cross-browser</span></div>
-          <p class="contrib"><strong>My contribution:</strong> Testing &amp; defect reporting</p>
-        </article>
-        <article class="card show" data-cat="sqa webapp">
-          <div class="show-visual v3" aria-hidden="true">🔌</div>
-          <h3>API Testing &amp; Validation</h3>
-          <p>API testing using Postman — validating endpoints, response codes, response data, and request/response behavior.</p>
-          <div class="tags"><span>Postman</span><span>API Testing</span><span>Request/Response Validation</span></div>
-          <p class="contrib"><strong>My contribution:</strong> API testing &amp; validation</p>
-        </article>
-        <article class="card show" data-cat="sqa">
-          <div class="show-visual v4" aria-hidden="true">⚡</div>
-          <h3>Performance &amp; Load Testing</h3>
-          <p>Performance and load testing activities using Apache JMeter, contributing to software quality improvement with developers and team members.</p>
-          <div class="tags"><span>Apache JMeter</span><span>Performance Testing</span></div>
-          <p class="contrib"><strong>My contribution:</strong> Performance testing support</p>
-        </article>
-        <article class="card show" data-cat="ecom">
-          <div class="show-visual v6" aria-hidden="true">🛒</div>
-          <h3>eBay Store Operations</h3>
-          <p>Day-to-day management of eBay stores — product research, sourcing, listing creation and optimization, inventory, order processing, and customer support (part-time, remote).</p>
-          <div class="tags"><span>eBay</span><span>Product Research</span><span>Listings</span><span>Inventory &amp; Orders</span></div>
-          <p class="contrib"><strong>My contribution:</strong> Store management &amp; operations</p>
-        </article>
-        <article class="card show" data-cat="ecom">
-          <div class="show-visual v7" aria-hidden="true">🏬</div>
-          <h3>Shopify, Amazon &amp; Walmart Operations</h3>
-          <p>Shopify store creation, product listing, sales management, and order activities; Amazon/Walmart product research, listing, order fulfillment, and store operations.</p>
-          <div class="tags"><span>Shopify</span><span>Amazon</span><span>Walmart</span></div>
-          <p class="contrib"><strong>My contribution:</strong> E-commerce operations</p>
-        </article>
-        <article class="card show" data-cat="support webapp">
-          <div class="show-visual v8" aria-hidden="true">🛠️</div>
-          <h3>Enterprise Systems Support &amp; Training — PRAL</h3>
-          <p>Technical training and support for enterprise systems used by Customs staff — WeBoc, Anti-Smuggling Portal, and Sales Trac — plus resolving software, hardware, and networking issues at Pakistan Revenue Automation Ltd.</p>
-          <div class="tags"><span>User Support</span><span>Technical Training</span><span>Enterprise Systems</span></div>
-          <p class="contrib"><strong>My contribution:</strong> Support &amp; training (not development)</p>
-        </article>
-        <article class="card show" data-cat="digital">
-          <div class="show-visual v9" aria-hidden="true">🎬</div>
-          <h3>YouTube Channel Content Operations</h3>
-          <p>Managed day-to-day content operations and scheduling for multiple YouTube channels at Whizzy Marketing — uploads, workflow requirements, and routine channel management.</p>
-          <div class="tags"><span>YouTube</span><span>Content Operations</span><span>Scheduling</span></div>
-          <p class="contrib"><strong>My contribution:</strong> Content management</p>
-        </article>
-        <article class="card show" data-cat="digital">
-          <div class="show-visual v10" aria-hidden="true">📣</div>
-          <h3>Digital Marketing Accounts &amp; Campaigns</h3>
-          <p>Managed client digital accounts, content, and queries at Zaman IT Networks; supported paid advertising campaigns and maintained client communication.</p>
-          <div class="tags"><span>Digital Marketing</span><span>Paid Campaigns</span><span>Client Accounts</span></div>
-          <p class="contrib"><strong>My contribution:</strong> Account management &amp; campaign support</p>
-        </article>
-        <article class="card show" data-cat="apps mobile webapp">
-          <div class="show-visual v11" aria-hidden="true">🧾</div>
-          <h3>Counterly — POS for Small Shops</h3>
-          <p>A complete point-of-sale product: mobile app with checkout, refunds, stock and barcode scanning, plus a web portal and an admin dashboard with per-user web access control.</p>
-          <div class="tags"><span>React Native</span><span>Next.js</span><span>Supabase</span></div>
-          <p class="contrib"><strong>My contribution:</strong> Designed &amp; built — mobile app, web portal, admin</p>
-        </article>
-        <article class="card show" data-cat="apps webapp">
-          <div class="show-visual v12" aria-hidden="true">📊</div>
-          <h3>MarketPulse — Market Probability Platform</h3>
-          <p>A web platform for crypto and forex traders covering 48 pairs, with probability analysis from free data sources only, classified market news, pair charts, and a daily blog.</p>
-          <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Market Data</span></div>
-          <p class="contrib"><strong>My contribution:</strong> Designed &amp; built</p>
-        </article>
-        <article class="card show" data-cat="apps webapp">
-          <div class="show-visual v13" aria-hidden="true">🏠</div>
-          <h3>PropMatch — Real Estate Matching Platform</h3>
-          <p>An admin-mediated property platform for Rahim Yar Khan: owners list properties, seekers submit requirements, and the admin gets scored match suggestions and a deals pipeline. English / Roman Urdu.</p>
-          <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Bilingual UI</span></div>
-          <p class="contrib"><strong>My contribution:</strong> Designed &amp; built</p>
-        </article>
-        <article class="card show" data-cat="apps webapp">
-          <div class="show-visual v14" aria-hidden="true">💌</div>
-          <h3>LoveLink — AI Love Proposal Platform</h3>
-          <p>A no-signup platform where a sender builds a personalised proposal page (styles, themes, music, languages) and tracks the recipient's response through a private tracking link.</p>
-          <div class="tags"><span>Next.js</span><span>TypeScript</span></div>
-          <p class="contrib"><strong>My contribution:</strong> Designed &amp; built</p>
-        </article>
-        <article class="card show" data-cat="apps webapp">
-          <div class="show-visual v15" aria-hidden="true">📞</div>
-          <h3>CallAgent — AI Outbound Call Platform</h3>
-          <p>A SaaS platform where customers run AI outbound call campaigns — two agents (Truck Dispatcher and E-commerce Brand Approval), subscription packages with minute wallets, and a dedicated number per customer. Currently in demo mode.</p>
-          <div class="tags"><span>Next.js</span><span>AI Voice</span><span>SaaS</span></div>
-          <p class="contrib"><strong>My contribution:</strong> Designed &amp; built (demo mode)</p>
-        </article>
-        <article class="card show" data-cat="apps mobile">
-          <div class="show-visual v16" aria-hidden="true">📸</div>
-          <h3>PromptCam — AI Camera App</h3>
-          <p>A mobile app where you capture your own photo and edit it by typing a prompt, using AI image editing — pick a style, describe the change, get a new photo.</p>
-          <div class="tags"><span>React Native</span><span>Expo</span><span>AI Image Edit</span></div>
-          <p class="contrib"><strong>My contribution:</strong> Designed &amp; built</p>
-        </article>
-        <article class="card show" data-cat="apps mobile">
-          <div class="show-visual v17" aria-hidden="true">🗂️</div>
-          <h3>DocVault — Document Storage App</h3>
-          <p>A personal document storage app with private cloud storage, organised categories, biometric lock, and offline-first behaviour — documents save on the phone first and sync when internet returns.</p>
-          <div class="tags"><span>React Native</span><span>Expo</span><span>Supabase</span></div>
-          <p class="contrib"><strong>My contribution:</strong> Designed &amp; built</p>
-        </article>
-        <article class="card show" data-cat="apps webapp">
-          <div class="show-visual v18" aria-hidden="true">🏢</div>
-          <h3>Office 3D Walk</h3>
-          <p>A walkable 3D office in the browser: desks, meeting room and sofa area, with an animated character you walk using keyboard or a mobile joystick, in first or third person.</p>
-          <div class="tags"><span>Three.js</span><span>WebGL</span></div>
-          <p class="contrib"><strong>My contribution:</strong> Designed &amp; built</p>
-        </article>
-      </div>
+  <!-- 06 SERVICES -->
+  <section class="section wrap reveal" id="services">
+    <p class="sec-label">06 / SERVICES</p>
+    <h2 class="sec-h">What you can<br/><span>hire me for.</span></h2>
+    <div class="services-grid">
+      <div class="svc"><h3>Software Quality Assurance</h3><ul class="tick"><li>Manual Testing</li><li>Website Testing</li><li>Mobile Application Testing</li><li>API Testing</li><li>Performance Testing</li><li>Automation Testing</li></ul></div>
+      <div class="svc"><h3>E-commerce &amp; eBay</h3><ul class="tick"><li>eBay Store Management</li><li>Product Research</li><li>Product Listing Optimization</li><li>Inventory Management</li><li>Order Processing</li><li>E-commerce Operations</li></ul></div>
+      <div class="svc"><h3>Also Experienced In</h3><ul class="tick"><li>Shopify Store Operations</li><li>Amazon / Walmart Operations</li><li>Digital Marketing Support</li><li>WordPress Basics</li><li>Enterprise User Support &amp; Training</li></ul></div>
     </div>
   </section>
 
-  <!-- 08 EDUCATION -->
-  <section class="panel" id="education" data-title="Education" aria-label="Education">
-    <div class="panel-inner">
-      <h2 class="p-title"><span>08</span> Education</h2>
-      <div class="edu-list">
-        <article class="card edu"><div class="s-icon">🎓</div><div><h3>BS Information Technology</h3><p>Government College University Faisalabad</p><span class="edu-years">2013 – 2017</span></div></article>
-        <article class="card edu"><div class="s-icon">🏫</div><div><h3>ICS</h3><p>Army Public College Rahim Yar Khan</p><span class="edu-years">2011 – 2013</span></div></article>
-        <article class="card edu"><div class="s-icon">📚</div><div><h3>Matriculation</h3><p>Govt. Colony School Rahim Yar Khan</p><span class="edu-years">2009 – 2011</span></div></article>
-      </div>
+  <!-- 07 EDUCATION -->
+  <section class="section wrap reveal" id="education">
+    <p class="sec-label">07 / EDUCATION</p>
+    <h2 class="sec-h">Education</h2>
+    <div class="edu-rows">
+      <div class="edu-row"><h3>BS Information Technology</h3><p>Government College University Faisalabad</p><span class="mono-line">2013 – 2017</span></div>
+      <div class="edu-row"><h3>ICS</h3><p>Army Public College Rahim Yar Khan</p><span class="mono-line">2011 – 2013</span></div>
+      <div class="edu-row"><h3>Matriculation</h3><p>Govt. Colony School Rahim Yar Khan</p><span class="mono-line">2009 – 2011</span></div>
     </div>
   </section>
 
-  <!-- 09 STRENGTHS & SERVICES -->
-  <section class="panel" id="strengths" data-title="Strengths & Services" aria-label="Professional Strengths and Services">
-    <div class="panel-inner">
-      <h2 class="p-title"><span>09</span> Professional Strengths &amp; Services</h2>
-      <div class="strengths">
-        <span>🧠 Analytical Thinking</span><span>🧩 Problem Solving</span><span>🔍 Attention to Detail</span><span>💬 Communication</span><span>📝 Documentation</span><span>🤝 Teamwork</span><span>🔄 Adaptability</span><span>🎯 Independent Working</span>
-      </div>
-      <div class="services-grid">
-        <div class="card svc"><h3>🧪 Software Quality Assurance</h3><ul class="tick"><li>Manual Testing</li><li>Website Testing</li><li>Mobile Application Testing</li><li>API Testing</li><li>Performance Testing</li><li>Automation Testing</li></ul></div>
-        <div class="card svc"><h3>🛒 E-commerce &amp; eBay</h3><ul class="tick"><li>eBay Store Management</li><li>Product Research</li><li>Product Listing Optimization</li><li>Inventory Management</li><li>Order Processing</li><li>E-commerce Operations</li></ul></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 10 HIRE ME -->
-  <section class="panel" id="hire" data-title="Hire Me / Contact" aria-label="Hire Me and Contact">
-    <div class="panel-inner">
-      <h2 class="p-title"><span>10</span> Hire Me / Contact</h2>
-      <p class="p-lead">Open to SQA and e-commerce work. Reach me directly, or hire me through my professional profiles.</p>
-      <div class="hire-grid">
-        <div class="card hire-contact">
-          <h3>Contact details (from my CV)</h3>
-          <ul class="contact-list">
-            <li>📍 <span>Islamabad, Pakistan</span></li>
-            <li>✉️ <a href="mailto:noman.shahid437@gmail.com">noman.shahid437@gmail.com</a></li>
-            <li>📞 <a href="tel:+923055618922">0305-5618922</a></li>
-          </ul>
-          <p class="hire-note">Full-time: SQA Associate at Mercury Sols · Part-time: eBay &amp; e-commerce operations.</p>
-        </div>
-        <div class="card hire-platforms">
-          <h3>Hire me on</h3>
-          <a class="platform-btn fiverr" href="https://www.fiverr.com/m_noman_shahid" target="_blank" rel="noopener"><span class="pf-icon" aria-hidden="true">fi</span> Hire Me on Fiverr</a>
-          <a class="platform-btn pph" href="https://www.peopleperhour.com/freelancer/technology-programming/muhammad_noman-shahid-sqa-engineer-ecommerce-specialist-xnazjyx" target="_blank" rel="noopener"><span class="pf-icon" aria-hidden="true">P</span> Hire Me on PeoplePerHour</a>
-          <a class="platform-btn linkedin" href="https://www.linkedin.com/in/muhammad-noman-shahid-084588363/" target="_blank" rel="noopener"><span class="pf-icon" aria-hidden="true">in</span> Connect on LinkedIn</a>
+  <!-- 08 CONTACT -->
+  <section class="section wrap reveal" id="contact">
+    <p class="sec-label">08 / LET'S TALK</p>
+    <h2 class="sec-h">Got something<br/><span>worth testing?</span></h2>
+    <div class="contact-grid">
+      <div class="contact-left">
+        <p class="contact-p">Tell me what you're building or selling, and I'll come back with an honest view on how I can help — testing, store operations, or both.</p>
+        <dl class="facts">
+          <div><dt>BASED IN</dt><dd>Islamabad, Pakistan · Remote</dd></div>
+          <div><dt>EMAIL</dt><dd><a href="mailto:noman.shahid437@gmail.com">noman.shahid437@gmail.com</a></dd></div>
+          <div><dt>PHONE</dt><dd><a href="tel:+923055618922">0305-5618922</a></dd></div>
+          <div><dt>AVAILABILITY</dt><dd>Full-time SQA at Mercury Sols · Part-time e-commerce &amp; freelance testing</dd></div>
+        </dl>
+        <p class="mono-line hire-label">HIRE ME ON</p>
+        <div class="hire-btns">
+          <a class="platform-btn" href="https://www.fiverr.com/m_noman_shahid" target="_blank" rel="noopener"><span class="pf fiverr">fi</span> Fiverr ↗</a>
+          <a class="platform-btn" href="https://www.peopleperhour.com/freelancer/technology-programming/muhammad_noman-shahid-sqa-engineer-ecommerce-specialist-xnazjyx" target="_blank" rel="noopener"><span class="pf pph">P</span> PeoplePerHour ↗</a>
+          <a class="platform-btn" href="https://www.linkedin.com/in/muhammad-noman-shahid-084588363/" target="_blank" rel="noopener"><span class="pf linkedin">in</span> LinkedIn ↗</a>
         </div>
       </div>
-      <footer class="site-foot"><p>© 2026 Muhammad Noman Shahid · SQA Associate · eBay &amp; E-commerce Operations</p></footer>
+      <form class="enquiry" id="enquiry-form">
+        <div class="frow">
+          <label>Your name<input type="text" name="name" autocomplete="name" placeholder="Your name" /></label>
+          <label>Email<input type="email" name="email" autocomplete="email" placeholder="you@company.com" /></label>
+        </div>
+        <label>What do you need?
+          <select name="need">
+            <option>Software testing (SQA)</option>
+            <option>eBay store help</option>
+            <option>E-commerce operations</option>
+            <option>Something else</option>
+          </select>
+        </label>
+        <label>Tell me about it<textarea name="msg" rows="6" placeholder="What are we testing, selling, or shipping?"></textarea></label>
+        <button class="btn-solid submit" type="submit">Send enquiry →</button>
+        <p class="form-note">Opens your email app, addressed to me — nothing is stored on this site.</p>
+      </form>
     </div>
   </section>
-
 </main>
+
+<footer>
+  <div class="watermark" aria-hidden="true">Muhammad Noman Shahid</div>
+  <div class="foot-bar wrap">
+    <span><span class="plus">+</span> Portfolio · © 2026 Muhammad Noman Shahid</span>
+    <nav class="foot-links" aria-label="Footer"><a href="#work">WORK</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a></nav>
+    <a class="to-top" href="#top">Back to top ↑</a>
+  </div>
+</footer>
 
 <script src="scene.js"></script>
 <script src="main.js"></script>

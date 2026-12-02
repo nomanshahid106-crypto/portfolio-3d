@@ -1,16 +1,14 @@
 # Muhammad Noman Shahid — Professional Portfolio
 
-A premium personal portfolio built **strictly from my CV** — no invented companies, dates, certifications, achievements, or project links.
+A premium personal portfolio built **strictly from my CV** (plus the products I built, added at my request) — no invented companies, dates, certifications, or achievements, and **no external links on project cards**.
 
-**Content (from the CV):** SQA Associate at Mercury Sols (full-time, Sep 2026 – Present) · eBay Store Management & E-commerce Operations (part-time, remote) · Facilitation Officer at Pakistan Revenue Automation Ltd. (2020–2024) · YouTube Content Manager, Whizzy Marketing (2019–2020) · Digital Marketing Associate, Zaman IT Networks (2017–2019) · BS Information Technology, GC University Faisalabad.
+**Design (2026-12-01):** rebuilt in the editorial dark style of mtayyabsaleem.com — near-black `#0a0a0a` background, warm-white ink `#f4f4f2`, single indigo accent `#6366f1`, hairline dividers instead of boxes, JetBrains Mono section labels ("01 / INTRODUCTION"), Inter Tight display type, italic-serif rotating hero phrase, skills marquee, brief monogram loader, custom cursor ring, and soft staggered scroll reveals. Fully responsive; `prefers-reduced-motion` disables the loader, marquee, rotation and reveals.
 
-**10 sections:** Introduction · Professional Summary · Technical Skills · Professional Experience · SQA · eBay & E-commerce · Projects & Work Showcase (CV work + the products he built as an independent product builder — added at his request 2026-11-13; contribution stated, **no external project links**) · Education · Strengths & Services · Hire Me / Contact.
+**Content:** SQA Associate at Mercury Sols (full-time, Sep 2026 – Present) · eBay Store Management & E-commerce Operations (part-time, remote) · Facilitation Officer at Pakistan Revenue Automation Ltd. (2020–2024) · YouTube Content Manager, Whizzy Marketing (2019–2020) · Digital Marketing Associate, Zaman IT Networks (2017–2019) · BS Information Technology, GC University Faisalabad. Note: SQL/database content was removed at my instruction (2026-11-13) — it is not presented as my skill.
 
-**Signature interaction — globe-like 3D rotation:** in Animated mode every section is a full-screen panel; scrolling, swiping, arrow keys, the dot indicators rotates the current panel away around a vertical axis while the next rotates in (CSS 3D transforms + perspective, transitions locked while running). Wheel input scrolls a panel's own content first and only rotates at its top/bottom edge.
+**Sections:** Hero (stats + marquee) · 01 Introduction · 02 Toolkit (numbered index) · 03 Experience · 04 Selected Work (17 cards, filterable; contribution stated on every card) · 05 Principles (professional strengths) · 06 Services · 07 Education · 08 Let's Talk.
 
-**Animation-free mode:** the "📄 View Full Profile Without Animations" button at the top switches to one continuous, normally scrollable page with all sections visible, and back via "Return to Animated Experience". A visitor's system `prefers-reduced-motion` starts the site in full mode automatically.
-
-**Hire Me:** all three buttons link to his real profiles — Fiverr (fiverr.com/m_noman_shahid), PeoplePerHour and LinkedIn (links provided by him on 2026-11-13).
+**Hire Me:** buttons link to my real profiles — Fiverr (fiverr.com/m_noman_shahid), PeoplePerHour and LinkedIn (links provided 2026-11-13). The enquiry form opens the visitor's email app addressed to me; nothing is stored on the site.
 
 ## Run locally
 Any static server, e.g. `npx serve .` — then open the printed URL. No build step; the only external asset is Google Fonts.
@@ -18,5 +16,5 @@ Any static server, e.g. `npx serve .` — then open the printed URL. No build st
 ## Files
 - `index.html` — content & structure
 - `style.css` — all styling
-- `scene.js` — the globe-like panel rotation engine + animated/full mode toggle (no libraries)
-- `main.js` — showcase category filter
+- `scene.js` — loader overlay + custom cursor ring
+- `main.js` — rotating hero phrase, counters, reveals, work filter, enquiry form (mailto)
