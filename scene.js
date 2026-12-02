@@ -10,10 +10,15 @@
   if (loader) {
     if (reduced) { loader.classList.add('done'); }
     else {
-      var n = 0;
+      var n = 0, started = Date.now();
       var iv = setInterval(function () {
         n += Math.floor(Math.random() * 16) + 7;
-        if (n >= 100) { n = 100; clearInterval(iv); setTimeout(function () { loader.classList.add('done'); }, 120); }
+        if (n >= 100) {
+          n = 100; clearInterval(iv);
+          // Stay long enough for the animated name to finish writing itself
+          var wait = Math.max(120, 1400 - (Date.now() - started));
+          setTimeout(function () { loader.classList.add('done'); }, wait);
+        }
         if (pct) pct.textContent = n + '%';
       }, 70);
       // Hard stop: never trap the visitor behind the loader
