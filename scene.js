@@ -1,30 +1,8 @@
-// Scene dressing for the editorial design: the brief loading overlay
-// (monogram + counting percentage, like the reference site) and the
-// custom cursor ring that follows the pointer on fine-pointer devices.
+// Custom cursor ring that follows the pointer on fine-pointer devices.
+// (The loading overlay was removed at the user's request on 2026-12-02 —
+// the site now opens directly.)
 (function () {
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  // Loader — quick count to 100, then fade out. Skipped for reduced motion.
-  var loader = document.getElementById('loader');
-  var pct = document.getElementById('loader-pct');
-  if (loader) {
-    if (reduced) { loader.classList.add('done'); }
-    else {
-      var n = 0, started = Date.now();
-      var iv = setInterval(function () {
-        n += Math.floor(Math.random() * 16) + 7;
-        if (n >= 100) {
-          n = 100; clearInterval(iv);
-          // Stay long enough for the animated name to finish writing itself
-          var wait = Math.max(120, 1400 - (Date.now() - started));
-          setTimeout(function () { loader.classList.add('done'); }, wait);
-        }
-        if (pct) pct.textContent = n + '%';
-      }, 70);
-      // Hard stop: never trap the visitor behind the loader
-      setTimeout(function () { loader.classList.add('done'); }, 2500);
-    }
-  }
 
   // Custom cursor ring
   var cursor = document.getElementById('cursor');
