@@ -1,6 +1,6 @@
 # Muhammad Noman Shahid — Professional Portfolio
 
-A premium personal portfolio built **strictly from my CV** (plus the products I built, added at my request) — no invented companies, dates, certifications, or achievements, and **no external links on project cards**.
+A premium personal portfolio with my portrait photo (profile.jpg) in the hero, built **strictly from my CV** (plus the products I built, added at my request) — no invented companies, dates, certifications, or achievements, and **no external links on project cards**.
 
 **Design (2026-12-01):** rebuilt in the editorial dark style of mtayyabsaleem.com — near-black `#0a0a0a` background, warm-white ink `#f4f4f2`, single indigo accent `#6366f1`, hairline dividers instead of boxes, JetBrains Mono section labels ("01 / INTRODUCTION"), Inter Tight display type, italic-serif rotating hero phrase, skills marquee, brief monogram loader, custom cursor ring, and soft staggered scroll reveals. Fully responsive; `prefers-reduced-motion` disables the loader, marquee, rotation and reveals.
 
